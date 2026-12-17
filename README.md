@@ -2,7 +2,7 @@
 
 Mohammad Abu Shariha. B.S. Computer Science, minor in Artificial Intelligence Engineering, The Pennsylvania State University, graduating May 2027.
 
-> Source code for course work is kept private to respect Penn State course policies. Available on request.
+> Selected code I wrote is included in each course's code/ folder where course policy allows. Courses whose policies forbid posting solutions are described at course level only, and other code is available on request.
 
 Each course folder has a short description of the course, a table of every assignment and project with what I built and which tools I used, and figures I produced where they help. Standalone projects that grew out of a course have their own repositories (linked below).
 
