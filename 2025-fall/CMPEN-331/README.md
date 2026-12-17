@@ -10,6 +10,8 @@ How a processor is built, from MIPS assembly to a five-stage pipelined MIPS CPU 
 | Lab 2: UTF-8 encoder | A MIPS program that converts 17 Unicode code points to UTF-8 using only masks and shifts. | MIPS assembly, MARS |
 | Lab 1: Up/down counter | A 3-bit counter that steps 0 to 5 up or down and drives a seven segment display, with a testbench. | Verilog, Vivado |
 
+**Code:** [code/](code/) has the pipelined CPU: 27 Verilog modules in `src/`, the testbench in `sim/` and the Zybo Z7 constraints. The course-provided instruction memory (test program) is not included.
+
 ## Figures
 
 Final project: simulation waveform of the pipelined CPU.

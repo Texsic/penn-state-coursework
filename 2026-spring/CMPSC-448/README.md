@@ -12,6 +12,8 @@ A survey of machine learning, from regression, nearest neighbors and gradient de
 
 **Results:** XGBoost reached 0.8534 and Random Forest 0.8491 test accuracy on a9a.
 
+**Code:** [code/](code/) has the HW 3 XGBoost and Random Forest grid searches as scripts and notebooks.
+
 ## Figures
 
 k-NN cross-validation accuracy, raw vs. standardized features (HW 2).

@@ -10,6 +10,8 @@ Methods for finding patterns in data: similarity, preprocessing, classification,
 
 **Results:** an engineered delinquency feature correlated +0.4002 with default, stronger than any of the 23 original features; k-means++ found the best k = 5 solution in 14 of 20 runs vs. 4 of 20 for random starts.
 
+**Code:** [code/](code/) has both notebooks with outputs. The datasets are not included.
+
 ## Figures
 
 Correlation heatmap of the credit card attributes (PA 1).

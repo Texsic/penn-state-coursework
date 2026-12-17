@@ -11,4 +11,6 @@ Systems programming in C on Linux: file I/O, processes, signals, interprocess co
 | Assignment 10: Deadlock | Threads that take two mutexes in opposite order to force a deadlock, detected with `pthread_mutex_trylock`. | C, pthreads |
 | Dogs database | A menu driven program that adds, changes, deletes and searches records in a binary file with `lseek`. | C, POSIX I/O |
 
+**Code:** [code/](code/) has his individual C programs (processes, signals, message queues, shared memory, sockets). The group project is not included.
+
 Notes: the group project was done by a team of four.

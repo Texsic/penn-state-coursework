@@ -12,6 +12,8 @@ The foundations of pattern recognition and neural networks, from Bayesian decisi
 
 **Results:** the tuned CNN reached 99.16% test accuracy (84 of 10,000 digits misclassified); standardizing the Wine data raised k-means cluster purity from 70.2% to 96.6%.
 
+**Code:** [code/](code/) has the CA 2 Bayes classifier and perceptron and the CA 4 k-means script.
+
 Notes: CA 3 builds on course-provided starter scripts (`mlp.py` and `cnn.py`).
 
 ## Figures
