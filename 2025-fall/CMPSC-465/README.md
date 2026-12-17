@@ -5,7 +5,7 @@ Design and analysis of algorithms, with proofs of correctness and running time. 
 
 ## Work
 
-Mohammad completed twelve homework sets, all written in LaTeX. Each set mixed hand traces of standard algorithms, new algorithm designs for given problems, and proofs of correctness and running time.
+I completed twelve homework sets, all written in LaTeX. Each set mixed hand traces of standard algorithms, new algorithm designs for given problems, and proofs of correctness and running time.
 
 **Skills:** algorithm design, proofs of correctness, asymptotic and recurrence analysis, graph algorithms, network flow reductions, greedy and dynamic programming, linear programming.
 

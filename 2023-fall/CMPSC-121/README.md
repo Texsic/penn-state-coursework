@@ -3,7 +3,7 @@
 
 A first programming course in C++, from variables, loops and functions to arrays, pointers, structs, classes and recursion.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | HW 12: Dice simulation | A `Dice` class used to simulate one million rolls of three dice, compare experimental and theoretical probabilities, and print a text histogram of sums. | C++ |
 | Lab 10: Dynamic memory | A test score program that allocates an array with `new`, bubble sorts it with pointer arithmetic, and averages it. | C++ |

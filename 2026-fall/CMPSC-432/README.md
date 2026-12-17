@@ -3,7 +3,7 @@
 
 Methods for finding patterns in data: similarity, preprocessing, classification, clustering and association rule mining.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | PA 1: Credit default classification | A notebook on a 24,000-client credit card dataset with data quality checks, feature rankings, four engineered features and PCA, then decision trees, logistic regression and an MLP compared on the same stratified 5-fold cross-validation folds. | Python, pandas, scikit-learn, matplotlib |
 | PA 2: k-means from scratch | k-means and bisecting k-means written from scratch with a set of cluster validity measures, applied to the same data after PCA, compared against scikit-learn, and used to profile the clusters and choose k. | Python, NumPy, pandas, scikit-learn, SciPy |

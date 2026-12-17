@@ -5,7 +5,7 @@ A calculus-based first course in probability. It covers the axioms of probabilit
 
 ## Work
 
-Mohammad completed twelve homework sets following the course textbook, most typeset in LaTeX and a few handwritten. The work was problem solving and derivation across every topic above.
+I completed twelve homework sets following the course textbook, most typeset in LaTeX and a few handwritten. The work was problem solving and derivation across every topic above.
 
 **Skills:** probability modeling, counting, conditional probability and Bayes' theorem, random variables and their distributions, moment generating functions, joint distributions, normal approximation and the central limit theorem.
 

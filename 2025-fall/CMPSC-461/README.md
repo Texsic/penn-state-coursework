@@ -5,7 +5,7 @@ How programming languages are specified and implemented. The course covers lexic
 
 ## Work
 
-Mohammad completed two programming projects and seven written homework sets. In the projects he built a hand-written lexer and recursive descent parser in Python and then extended it with scoping and type checking. The homework combined formal work (grammars, automata, typing derivations, verification) with functional programming in Scheme.
+I completed two programming projects and seven written homework sets. In the projects I built a hand-written lexer and recursive descent parser in Python and then extended it with scoping and type checking. The homework combined formal work (grammars, automata, typing derivations, verification) with functional programming in Scheme.
 
 **Skills:** lexing and parsing, abstract syntax trees, symbol tables and scope, type inference, functional programming, program verification.
 

@@ -3,7 +3,7 @@
 
 The second C++ course, focused on classes, dynamic memory, linked lists, stacks, queues, templates, recursion, binary trees and algorithm analysis.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | Project 12: Algorithm analysis | A report that timed three maximum subsequence sum algorithms (brute force, divide and conquer, linear scan), charted the results and compared them with expected complexity. | Word, Excel |
 | Project 11: Binary search tree | A BST keyed by student name that reads course records from a file, keeps a running average per student, and writes an in-order report. | C++ |

@@ -5,7 +5,7 @@ The statistics half of a two-course probability and statistics sequence. The cou
 
 ## Work
 
-Mohammad completed the weekly homework sets in LaTeX and wrote his own exam reference sheets on estimation and on confidence intervals and hypothesis tests.
+I completed the weekly homework sets in LaTeX and wrote my own exam reference sheets on estimation and on confidence intervals and hypothesis tests.
 
 **Skills:** sampling distributions, maximum likelihood and method of moments estimation, confidence intervals, one-sample and two-sample hypothesis testing, power and sample size.
 

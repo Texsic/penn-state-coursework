@@ -3,7 +3,7 @@
 
 The foundations of pattern recognition and neural networks, from Bayesian decision theory and the perceptron to MLPs, CNNs and unsupervised learning.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | CA 3: MLP and CNN on MNIST | MLP experiments on epochs, batch size, learning rate and network size, a probe that traced the provided settings' failure to dead ReLU units, and a tuned CNN. | Python, PyTorch, matplotlib |
 | CA 4: PCA and k-means | PCA and k-means on the Wine dataset with elbow plots and a purity check, showing how standardization changes the clusters. | Python, scikit-learn, matplotlib |

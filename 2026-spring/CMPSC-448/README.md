@@ -3,7 +3,7 @@
 
 A survey of machine learning, from regression, nearest neighbors and gradient descent to SVMs, ensembles and reinforcement learning.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | HW 3: Boosting and random forests | Tuned XGBoost and Random Forest on the LIBSVM a9a dataset with a stratified hold-out split and a 36-configuration grid per model, then refit the best configuration. | Python, scikit-learn, XGBoost |
 | HW 2: Gradient descent and k-NN | Batch and stochastic gradient descent for a regularized loss written from scratch with convergence plots, and a k-NN notebook that picks k with 5-fold cross-validation on raw and standardized features. | Python, NumPy, scikit-learn, matplotlib |

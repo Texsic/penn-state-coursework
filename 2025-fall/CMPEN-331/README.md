@@ -3,7 +3,7 @@
 
 How a processor is built, from MIPS assembly to a five-stage pipelined MIPS CPU written in Verilog and taken to a Zynq-7000 FPGA.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | Final project: Pipelined MIPS CPU | A five-stage CPU in 28 Verilog modules with forwarding, hazard detection and stall logic; the extra credit version adds branches, jumps and most R-type instructions. Taken through implementation and bitstream generation for a Zybo Z7. | Verilog, Vivado, Zybo Z7 |
 | Labs 3 to 5: Pipeline stages | The same CPU built one stage at a time (fetch and decode, execute and memory, write-back), each verified in simulation. | Verilog, Vivado |

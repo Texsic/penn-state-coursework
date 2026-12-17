@@ -3,7 +3,7 @@
 
 The second semester of calculus: techniques of integration, numerical integration, improper integrals, and sequences and series.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | Calculator programs | Eight TI-84 helper programs named for course topics, including areas, an integration rule, partial fractions, trigonometric substitution and percent error. | TI-84 Plus CE (TI-BASIC) |
 

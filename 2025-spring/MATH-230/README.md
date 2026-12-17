@@ -3,7 +3,7 @@
 
 Multivariable calculus: vectors, lines and planes, partial derivatives, multiple integrals and vector calculus.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | Desmos graphs | Four interactive graphs that visualize vectors and lines: a vector set by sliders, a line built from a position and direction vector in parametric form, and a line in 3D. | Desmos, Desmos 3D |
 

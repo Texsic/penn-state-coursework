@@ -3,7 +3,7 @@
 
 An independent research project on AI and human engineer decision making on risk, comparing how three frontier language models and Penn State students set pressure vessel inspection intervals under the API 510 code limit.
 
-| Project | What Mohammad built | Tools |
+| Project | What I built | Tools |
 |---|---|---|
 | Study design | A literature review, a pre-registered hypothesis and analysis plan, and a five-vessel decision task worded identically for the student survey and the LLMs. | Word, Qualtrics |
 | Model-run pipeline | A prompt builder, an answer parser with unit tests, and resumable logged API runs for three LLMs. | Python |
